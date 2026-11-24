@@ -1,0 +1,77 @@
+{
+ "generated": "2026-11-24T12:21:45Z",
+ "latest": {
+  "lexwork-solothurn-city|switzerland/solothurn/solothurn/acts": {
+   "attempt": 1,
+   "audit": {
+    "examples": [],
+    "match_neither": 0,
+    "match_new": 5,
+    "match_old": 0,
+    "method": "the collection's PDF of the act's current version (its pdf_link, a second rendering of the same text), its words against the words of the version held here (97% or more found = agrees)",
+    "sampled": 5,
+    "unreadable": 0
+   },
+   "census": {
+    "checked": 14,
+    "current": 96,
+    "gone": 0,
+    "held": 96,
+    "not_at_source": 0,
+    "out_of_scope": 0,
+    "pending": 0,
+    "repo": 96,
+    "source_in_scope": 96
+   },
+   "check_id": "ch-lexwork-solothurn-city-20261124T122050Z",
+   "commits": null,
+   "corpus": "switzerland/solothurn/solothurn/acts",
+   "error": null,
+   "finished": "2026-11-24T12:21:44Z",
+   "flags": [],
+   "gap": 0,
+   "note": "reglemente.stadt-solothurn.ch: index of 96 acts (96 in force); held 96; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 14 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "outcome": "no-change",
+   "published": {
+    "added": [],
+    "changed": [],
+    "removed": []
+   },
+   "requests": 23,
+   "runner": "lawwatch switzerland (5f59fe7c67)",
+   "schema": "lexifina-check/1",
+   "seen": {
+    "added": [],
+    "changed": [],
+    "removed": []
+   },
+   "snapshot": "96 entries, 96 in force (reglemente.stadt-solothurn.ch)",
+   "source": "lexwork-solothurn-city",
+   "started": "2026-11-24T12:20:50Z",
+   "unexplained": 0,
+   "update": {
+    "left_for_next_check": 0,
+    "letters_check_dropped": {},
+    "new": 0,
+    "nothing_new": 0,
+    "parts": [],
+    "pdf_only": 0,
+    "re_read": 0,
+    "unreadable": 0
+   },
+   "verify": {
+    "cycle_days": 7,
+    "examples": [],
+    "held": 96,
+    "method": "each act compared this check (14 of 96: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from reglemente.stadt-solothurn.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "not_compared": {},
+    "not_compared_why": null,
+    "ok": true,
+    "swept": 14,
+    "versions_checked": 14,
+    "versions_differ": 0
+   }
+  }
+ },
+ "schema": "lexifina-check/1"
+}
