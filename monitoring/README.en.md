@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Solothurn only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-11-24 12:21 UTC, Solothurn: systematic collection (reglemente.stadt-solothurn.ch): 23 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason.
+**Last check:** 2026-11-25 07:51 UTC, Solothurn: systematic collection (reglemente.stadt-solothurn.ch): 25 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Solothurn: systematic collection (reglemente.stadt-solothurn.ch)](https://reglemente.stadt-solothurn.ch/) | `<act>/` | daily | 2026-11-24 12:21 UTC | no change | watched |
+| [Solothurn: systematic collection (reglemente.stadt-solothurn.ch)](https://reglemente.stadt-solothurn.ch/) | `<act>/` | daily | 2026-11-25 07:51 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-11-25 07:51](checks/2026-11.md#ch-lexwork-solothurn-city-20261125t075123z) | lexwork-solothurn-city | 25 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-11-24 12:20](checks/2026-11.md#ch-lexwork-solothurn-city-20261124t122050z) | lexwork-solothurn-city | 23 | 0 | 0 | 0 | 0 (0) | no change | — |
 
 ## Check it yourself
