@@ -6,18 +6,19 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Solothurn only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-05 06:04 UTC, Solothurn: systematic collection (reglemente.stadt-solothurn.ch): 23 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason. Flags: `verify-differ`.
+**Last check:** 2026-12-06 06:14 UTC, Solothurn: systematic collection (reglemente.stadt-solothurn.ch): 24 addresses read; 0 added, 0 changed, 0 removed; no change; 0 not published, 0 of them with no reason. Flags: `verify-differ`.
 
 ## Sources
 
 | Source | Folders | How often | Last successful check | Last result | State |
 | --- | --- | --- | --- | --- | --- |
-| [Solothurn: systematic collection (reglemente.stadt-solothurn.ch)](https://reglemente.stadt-solothurn.ch/) | `<act>/` | daily | 2026-12-05 06:04 UTC | no change | watched |
+| [Solothurn: systematic collection (reglemente.stadt-solothurn.ch)](https://reglemente.stadt-solothurn.ch/) | `<act>/` | daily | 2026-12-06 06:14 UTC | no change | watched |
 
 ## The last 30 days
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-06 06:14](checks/2026-12.md#ch-lexwork-solothurn-city-20261206t061420z) | lexwork-solothurn-city | 24 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-05 06:04](checks/2026-12.md#ch-lexwork-solothurn-city-20261205t060426z) | lexwork-solothurn-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-04 06:08](checks/2026-12.md#ch-lexwork-solothurn-city-20261204t060809z) | lexwork-solothurn-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-03 06:06](checks/2026-12.md#ch-lexwork-solothurn-city-20261203t060621z) | lexwork-solothurn-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
