@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-06T06:34:05Z",
+ "generated": "2026-12-07T06:29:44Z",
  "latest": {
   "lexwork-solothurn-city|switzerland/solothurn/solothurn/acts": {
    "attempt": 1,
@@ -23,14 +23,14 @@
     "repo": 96,
     "source_in_scope": 96
    },
-   "check_id": "ch-lexwork-solothurn-city-20261206T061420Z",
+   "check_id": "ch-lexwork-solothurn-city-20261207T060833Z",
    "commits": null,
    "corpus": "switzerland/solothurn/solothurn/acts",
    "error": null,
-   "finished": "2026-12-06T06:14:49Z",
+   "finished": "2026-12-07T06:09:02Z",
    "flags": [
     {
-     "detail": "1 of 19 texts differ from the source",
+     "detail": "1 of 16 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
@@ -42,7 +42,7 @@
     "changed": [],
     "removed": []
    },
-   "requests": 24,
+   "requests": 23,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "96 entries, 96 in force (reglemente.stadt-solothurn.ch)",
    "source": "lexwork-solothurn-city",
-   "started": "2026-12-06T06:14:20Z",
+   "started": "2026-12-07T06:08:33Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -75,7 +75,7 @@
     "not_compared_why": null,
     "ok": false,
     "swept": 15,
-    "versions_checked": 19,
+    "versions_checked": 16,
     "versions_differ": 1
    }
   }
