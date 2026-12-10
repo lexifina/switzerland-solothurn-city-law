@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-09T16:24:36Z",
+ "generated": "2026-12-10T00:55:43Z",
  "latest": {
   "lexwork-solothurn-city|switzerland/solothurn/solothurn/acts": {
    "attempt": 1,
@@ -13,7 +13,7 @@
     "unreadable": 0
    },
    "census": {
-    "checked": 14,
+    "checked": 15,
     "current": 96,
     "gone": 0,
     "held": 96,
@@ -23,26 +23,26 @@
     "repo": 96,
     "source_in_scope": 96
    },
-   "check_id": "ch-lexwork-solothurn-city-20261209T160523Z",
+   "check_id": "ch-lexwork-solothurn-city-20261210T003416Z",
    "commits": null,
    "corpus": "switzerland/solothurn/solothurn/acts",
    "error": null,
-   "finished": "2026-12-09T16:05:49Z",
+   "finished": "2026-12-10T00:34:46Z",
    "flags": [
     {
-     "detail": "1 of 15 texts differ from the source",
+     "detail": "1 of 16 texts differ from the source",
      "flag": "verify-differ"
     }
    ],
    "gap": 0,
-   "note": "reglemente.stadt-solothurn.ch: index of 96 acts (96 in force); held 96; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 14 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
+   "note": "reglemente.stadt-solothurn.ch: index of 96 acts (96 in force); held 96; 0 in force and in scope not held yet, 0 out of scope (land-use plans, concessions, directives, forms: as the builder), 0 published only as PDF; 15 held acts compared with the collection this check (every one within 7 days); 0 candidate acts read",
    "outcome": "no-change",
    "published": {
     "added": [],
     "changed": [],
     "removed": []
    },
-   "requests": 22,
+   "requests": 23,
    "runner": "lawwatch switzerland (08a05acd17)",
    "schema": "lexifina-check/1",
    "seen": {
@@ -52,7 +52,7 @@
    },
    "snapshot": "96 entries, 96 in force (reglemente.stadt-solothurn.ch)",
    "source": "lexwork-solothurn-city",
-   "started": "2026-12-09T16:05:23Z",
+   "started": "2026-12-10T00:34:16Z",
    "unexplained": 0,
    "update": {
     "left_for_next_check": 0,
@@ -70,12 +70,12 @@
      "1.7-1 (1-7-1-dgo): 2026-01-01"
     ],
     "held": 96,
-    "method": "each act compared this check (14 of 96: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from reglemente.stadt-solothurn.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
+    "method": "each act compared this check (15 of 96: a seventh of the held acts, every one within 7 days, and the acts this check wrote) read again from reglemente.stadt-solothurn.ch (the act document and each version by id); every version held here against the collection's XHTML of the same day, letters and digits (the builder's letters check, ch_cantons.letters_check, so how a parse splits the text into files does not count); and the corpus's newest version rendered by the builder (gitlaw_common) against the files at the tip of main. A difference is corrected by the next check's update when today's parse gives back the act's other held versions exactly; otherwise it is listed for a rebuild decision",
     "not_compared": {},
     "not_compared_why": null,
     "ok": false,
-    "swept": 14,
-    "versions_checked": 15,
+    "swept": 15,
+    "versions_checked": 16,
     "versions_differ": 1
    }
   }
