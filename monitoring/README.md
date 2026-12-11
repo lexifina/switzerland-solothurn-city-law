@@ -6,18 +6,26 @@
 
 Wie global-law jedes Land beobachtet: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). Diese Seite zeigt dasselbe nur für Solothurn: jedes Lesen einer amtlichen Quelle, wann, und was daraus folgte (Vorschriften hinzugefügt, geändert und entfernt). Maschinenlesbar in [data/checks/](../data/checks/) (JSON Lines, Schema `lexifina-check/1`), in `git log` als Commits mit `Kind: check` und Monat für Monat in [checks/](checks/).
 
-**Letzte Prüfung:** 2026-12-10 00:34 UTC, Solothurn: Systematische Sammlung (reglemente.stadt-solothurn.ch): 23 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; keine Änderung; 0 nicht veröffentlicht, davon 0 ohne Grund. Hinweise: `verify-differ`.
+**Letzte Prüfung:** 2026-12-11 15:06 UTC, Solothurn: Systematische Sammlung (reglemente.stadt-solothurn.ch): 0 Adressen gelesen; 0 hinzugefügt, 0 geändert, 0 entfernt; die Prüfung ist fehlgeschlagen; 0 nicht veröffentlicht, davon 0 ohne Grund.
 
 ## Quellen
 
 | Quelle | Ordner | Wie oft | Letzte erfolgreiche Prüfung | Letztes Ergebnis | Stand |
 | --- | --- | --- | --- | --- | --- |
-| [Solothurn: Systematische Sammlung (reglemente.stadt-solothurn.ch)](https://reglemente.stadt-solothurn.ch/) | `<act>/` | täglich | 2026-12-10 00:34 UTC | keine Änderung | beobachtet |
+| [Solothurn: Systematische Sammlung (reglemente.stadt-solothurn.ch)](https://reglemente.stadt-solothurn.ch/) | `<act>/` | täglich | 2026-12-10 00:34 UTC | die Prüfung ist fehlgeschlagen | beobachtet |
 
 ## Die letzten 30 Tage
 
 | Beginn (UTC) | Quelle | Gelesen | Hinzugefügt | Geändert | Entfernt | Nicht veröffentlicht (ohne Grund) | Ergebnis | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-11 15:06](checks/2026-12.md#ch-lexwork-solothurn-city-20261211t150651z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 14:07](checks/2026-12.md#ch-lexwork-solothurn-city-20261211t140707z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 13:07](checks/2026-12.md#ch-lexwork-solothurn-city-20261211t130712z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 12:07](checks/2026-12.md#ch-lexwork-solothurn-city-20261211t120744z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 11:21](checks/2026-12.md#ch-lexwork-solothurn-city-20261211t112153z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 10:06](checks/2026-12.md#ch-lexwork-solothurn-city-20261211t100658z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 09:06](checks/2026-12.md#ch-lexwork-solothurn-city-20261211t090658z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
+| [2026-12-11 05:29](checks/2026-12.md#ch-lexwork-solothurn-city-20261211t052933z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | die Prüfung ist fehlgeschlagen | — |
 | [2026-12-10 00:34](checks/2026-12.md#ch-lexwork-solothurn-city-20261210t003416z) | lexwork-solothurn-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-09 16:05](checks/2026-12.md#ch-lexwork-solothurn-city-20261209t160523z) | lexwork-solothurn-city | 22 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
 | [2026-12-08 06:10](checks/2026-12.md#ch-lexwork-solothurn-city-20261208t061025z) | lexwork-solothurn-city | 23 | 0 | 0 | 0 | 0 (0) | keine Änderung `verify-differ` | — |
