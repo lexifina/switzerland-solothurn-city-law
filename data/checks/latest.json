@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-22T15:11:04Z",
+ "generated": "2026-12-26T21:28:26Z",
  "latest": {
   "lexwork-solothurn-city|switzerland/solothurn/solothurn/acts": {
-   "attempt": 9,
+   "attempt": 1,
    "audit": null,
    "census": {},
-   "check_id": "ch-lexwork-solothurn-city-20261222T150730Z",
+   "check_id": "ch-lexwork-solothurn-city-20261226T212507Z",
    "commits": null,
    "corpus": "switzerland/solothurn/solothurn/acts",
    "error": "RuntimeError: switzerland-solothurn-city-law: the builder's corpus.d could not be copied from the build machine",
-   "finished": "2026-12-22T15:07:32Z",
+   "finished": "2026-12-26T21:25:09Z",
    "flags": [],
    "gap": 0,
    "note": null,
@@ -29,7 +29,7 @@
    },
    "snapshot": null,
    "source": "lexwork-solothurn-city",
-   "started": "2026-12-22T15:07:30Z",
+   "started": "2026-12-26T21:25:07Z",
    "unexplained": 0,
    "verify": null
   }
