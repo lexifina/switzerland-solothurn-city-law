@@ -6,7 +6,7 @@
 
 How global-law monitors every country: [global-law monitoring/](https://github.com/lexifina/global-law/tree/main/monitoring). This page is the same for Solothurn only: every time an official source is read, when, and what came of it (acts added, changed and removed). The machine-readable form is [data/checks/](../data/checks/) (JSON Lines, schema `lexifina-check/1`), in `git log` as `Kind: check` commits, and month by month in [checks/](checks/).
 
-**Last check:** 2026-12-26 21:25 UTC, Solothurn: systematic collection (reglemente.stadt-solothurn.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
+**Last check:** 2026-12-29 15:07 UTC, Solothurn: systematic collection (reglemente.stadt-solothurn.ch): 0 addresses read; 0 added, 0 changed, 0 removed; the check failed; 0 not published, 0 of them with no reason.
 
 ## Sources
 
@@ -18,6 +18,14 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 
 | Started (UTC) | Source | Read | Added | Changed | Removed | Not published (no reason) | Result | Commits |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | ---: |
+| [2026-12-29 15:07](checks/2026-12.md#ch-lexwork-solothurn-city-20261229t150707z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 14:07](checks/2026-12.md#ch-lexwork-solothurn-city-20261229t140716z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 13:07](checks/2026-12.md#ch-lexwork-solothurn-city-20261229t130714z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 12:08](checks/2026-12.md#ch-lexwork-solothurn-city-20261229t120823z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 11:07](checks/2026-12.md#ch-lexwork-solothurn-city-20261229t110717z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 10:07](checks/2026-12.md#ch-lexwork-solothurn-city-20261229t100712z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 08:08](checks/2026-12.md#ch-lexwork-solothurn-city-20261229t080844z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
+| [2026-12-29 05:20](checks/2026-12.md#ch-lexwork-solothurn-city-20261229t052051z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-26 21:25](checks/2026-12.md#ch-lexwork-solothurn-city-20261226t212507z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 08:09](checks/2026-12.md#ch-lexwork-solothurn-city-20261223t080949z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
 | [2026-12-23 05:20](checks/2026-12.md#ch-lexwork-solothurn-city-20261223t052025z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
@@ -122,11 +130,6 @@ How global-law monitors every country: [global-law monitoring/](https://github.c
 | [2026-12-02 06:16](checks/2026-12.md#ch-lexwork-solothurn-city-20261202t061646z) | lexwork-solothurn-city | 22 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-12-01 06:42](checks/2026-12.md#ch-lexwork-solothurn-city-20261201t064223z) | lexwork-solothurn-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 | [2026-11-30 06:38](checks/2026-11.md#ch-lexwork-solothurn-city-20261130t063830z) | lexwork-solothurn-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-29 06:29](checks/2026-11.md#ch-lexwork-solothurn-city-20261129t062902z) | lexwork-solothurn-city | 26 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-28 08:09](checks/2026-11.md#ch-lexwork-solothurn-city-20261128t080904z) | lexwork-solothurn-city | 31 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
-| [2026-11-28 07:06](checks/2026-11.md#ch-lexwork-solothurn-city-20261128t070626z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-28 06:37](checks/2026-11.md#ch-lexwork-solothurn-city-20261128t063708z) | lexwork-solothurn-city | 0 | 0 | 0 | 0 | 0 (0) | the check failed | — |
-| [2026-11-27 06:44](checks/2026-11.md#ch-lexwork-solothurn-city-20261127t064439z) | lexwork-solothurn-city | 23 | 0 | 0 | 0 | 0 (0) | no change `verify-differ` | — |
 
 ## Check it yourself
 
